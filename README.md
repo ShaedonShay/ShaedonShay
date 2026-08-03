@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shaedon 👋
 
-<!--
-**ShaedonShay/ShaedonShay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student developer from Jamaica interested in Computer Science and AI Engineering.
 
-Here are some ideas to get you started:
+## About Me
+- 🏫 Student at Denbigh High School
+- 💻 Learning Python and software development
+- 🤖 Interested in Artificial Intelligence and Computer Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- Problem solving
+- Programming fundamentals
+
+## Projects
+- 🧠 Quiz Game
+- 🧮 Calculator App
+
+## Goals
+To build my skills in software development, AI, and machine learning.
+
+## Contact
+📍 Jamaica 🇯🇲
