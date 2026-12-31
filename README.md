@@ -15,6 +15,7 @@ I'm a student developer from Jamaica interested in Computer Science and AI Engin
 ## Projects
 - 🧠 Quiz Game
 - 🧮 Calculator App
+- 🔐 Password Generator
 
 ## Goals
 To build my skills in software development, AI, and machine learning.
